@@ -1,0 +1,17 @@
+{
+  "name": "dat-funnel-conversion-dropoff",
+  "displayName": "Multi-Step Product and Checkout Funnel Drop-Off Diagnosis (Chẩn đoán điểm rơi phễu chuyển đổi sản phẩm và thanh toán nhiều bước)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-funnel-conversion-dropoff",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Multi-Step Product and Checkout Funnel Drop-Off Diagnosis | Chẩn đoán điểm rơi phễu chuyển đổi sản phẩm và thanh toán nhiều bước - Phân tích phễu chuyển đổi tuần tự từ lúc onboarding",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-funnel-conversion-dropoff (Chẩn đoán điểm rơi phễu chuyển đổi sản phẩm và thanh toán nhiều bước) to my current task",
+    "Validate inputs and checklist for dat-funnel-conversion-dropoff"
+  ]
+}
